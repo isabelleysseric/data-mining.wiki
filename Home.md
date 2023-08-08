@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[Images/data-mining.png](https://github.com/isabelleysseric/data-mining/blob/589019feb6abcdb9c78d5dce25a63591f3b32e4f/Images/data-mining.png)" />
+  <img src="[Images/data-mining.png](https://github.com/isabelleysseric/data-mining/blob/Images/data-mining.png)" />
 </p>
 <br/>
 <br/>
