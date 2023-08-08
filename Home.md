@@ -5,7 +5,7 @@
 <br/>
 
 
-# Data Mining 
+# Data Mining Projects
 Data science programs with [Orange Data Mining](https://orangedatamining.com/) application.
 <br/>
 <br/>
@@ -13,7 +13,7 @@ Data science programs with [Orange Data Mining](https://orangedatamining.com/) a
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/data-mining">Data Mining</a> (GitHub)
-  &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/data-mining/wiki">Data Mining</a> (Wiki)<br/><br/>
+  &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/data-mining/wiki">Data Mining</a> (Wiki)<br/>
   <a href="https://github.com/isabelleysseric">isabelleysseric</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://isabelleysseric.com/">isabelleysseric.com</a> (Portfolio)
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn) <br/>
