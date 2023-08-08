@@ -22,10 +22,6 @@ Data science programs with [Orange Data Mining](https://orangedatamining.com/) a
 <br/>
 
 
-*Author: Isabelle Eysseric*
-<br/>
-<br/>
-
 
 ## Introduction
 Orange Data Mining allows you to build data science programs and visualize the results.
