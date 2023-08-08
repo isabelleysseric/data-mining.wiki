@@ -39,12 +39,8 @@ Orange Data Mining allows you to build data science programs and visualize the r
 <br/>
 
 
-## Conclusion
-<br/>
-<br/>
-
-
-## References
+## References  
+[Orange Data Mining](https://orangedatamining.com/) application  
 <br/>
 <br/>
 
