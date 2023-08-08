@@ -1,6 +1,9 @@
 <p align="center">
   <img src="[Images/data-mining.png](https://github.com/isabelleysseric/data-mining/blob/main/Images/data-mining.png)" />
 </p>
+<p align="center">
+  <img src="https://github.com/isabelleysseric/Vehicule-Autonome/blob/main/logo_vaul.png" />
+</p>
 <br/>
 <br/>
 
